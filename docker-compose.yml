@@ -1,0 +1,10 @@
+services:
+  voice_cleaner:
+    build: .
+    volumes:
+      - ./fixtures:/app/fixtures:ro
+      - ./out:/app/out
+      - ./models:/models
+    environment:
+      - MODEL_PATH=/models
+    command: ["--in", "fixtures", "--out", "out"]

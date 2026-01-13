@@ -1,0 +1,63 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Виртуальные окружения ---
+.env
+.venv
+env/
+venv/
+ENV/
+
+# --- Docker ---
+.dockerignore
+# Если не хочешь коммитить сами образы или кэш сборки
+# docker-data/
+
+# --- Временные файлы Spleeter и моделей ---
+# Исключаем скачанные модели (они тяжелые), если не нужно их хранить в Git
+spleeter_models/
+pretrained_models/
+models/
+
+# --- Результаты обработки и входные данные ---
+# Папки, которые мы монтируем как volumes
+out/
+fixtures/
+_tmp_proc/
+/tmp/voice_cleaner/
+
+# --- Логи и конфиги ---
+*.log
+.python-version
+.env
+.flaskenv
+
+# --- IDE (VS Code, PyCharm) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Системные файлы ---
+.DS_Store
+Thumbs.db
